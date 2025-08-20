@@ -1,0 +1,13 @@
+----------------------------------------
+Selection Sort time: 1665 microseconds
+
+----------------------------------------
+Insertion Sort time: 1266 microseconds
+
+----------------------------------------
+Merge Sort time: 366 microseconds
+
+----------------------------------------
+Quick Sort time: 94 microseconds
+
+----------------------------------------
